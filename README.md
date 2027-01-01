@@ -852,6 +852,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Ithakur2327/ithakur_DSA/tree/master/0278-first-bad-version) |
 | [0436-find-right-interval](https://github.com/Ithakur2327/ithakur_DSA/tree/master/0436-find-right-interval) |
 | [0887-super-egg-drop](https://github.com/Ithakur2327/ithakur_DSA/tree/master/0887-super-egg-drop) |
 | [1201-ugly-number-iii](https://github.com/Ithakur2327/ithakur_DSA/tree/master/1201-ugly-number-iii) |
@@ -1313,4 +1314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ithakur2327/ithakur_DSA/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ithakur2327/ithakur_DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
